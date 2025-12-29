@@ -1,0 +1,1 @@
+# 15.Write-a-python-program-to-find-the-sum-of-n-natural-numbers.-
